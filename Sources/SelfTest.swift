@@ -150,7 +150,7 @@ enum SelfTest {
 
 
         print("\n=== 8. 铃声版本迁移 ===")
-        check("SOUND_VERSION = 2", Engine.soundVersion == 2)
+        check("SOUND_VERSION = 3", Engine.soundVersion == 3)
         check("预设铃声 alarm", Engine.defaultSound == "alarm")
 
         print("\n=== 9. 双语字串 ===")

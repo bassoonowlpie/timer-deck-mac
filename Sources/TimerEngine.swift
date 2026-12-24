@@ -20,7 +20,7 @@ enum Engine {
     static let soundTones = ["alarm", "chime", "bell", "ping"]
     static let defaultSound = "alarm"
     /// 提一次版本号，让旧的存档一次性改用新的预设铃声
-    static let soundVersion = 2
+    static let soundVersion = 3
 
     // ------------------------------------------------------------- 基本 --
     static func coerceSound(_ value: String?, fallback: String) -> String {

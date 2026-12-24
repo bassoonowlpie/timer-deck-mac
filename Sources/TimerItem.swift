@@ -105,7 +105,7 @@ struct Settings: Codable, Equatable {
     var badge: Bool = true
     var notify: Bool = true
     var sound: String = "alarm"
-    var soundVersion: Int = 2
+    var soundVersion: Int = Engine.soundVersion
     var recentNames: [String] = []
     var recentDurations: [Double] = []
     /// 被使用者从表单里删掉的原生名称建议（删掉就不再出现）
